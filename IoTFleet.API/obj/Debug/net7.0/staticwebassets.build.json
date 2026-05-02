@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Tf1Nm8yR/OXiaK1mTTg35o1QNexD0DsGwYGMy90IW0w=",
+  "Source": "IoTFleet.API",
+  "BasePath": "_content/IoTFleet.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
